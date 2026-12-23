@@ -55,4 +55,5 @@ class MainActivity : ComponentActivity() {
             Text("Room lab variant 6. Смотрите Logcat по тегу ROOM_LAB")
         }
     }
+    //все
 }
